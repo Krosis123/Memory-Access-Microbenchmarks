@@ -1,0 +1,9 @@
+platform,cpu_mhz,array_bytes,n,accesses,elapsed_us,estimated_total_cycles,cycles_per_access,ns_per_access,final_idx,notes
+ESP32-C3,160,1024,256,200000,12575,2012000,10.06,62.88,128,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,2048,512,200000,12574,2011840,10.06,62.87,352,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,4000,1000,200000,12580,2012800,10.06,62.9,989,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,8000,2000,200000,12580,2012800,10.06,62.9,877,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,16000,4000,200000,12580,2012800,10.06,62.9,3883,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,32000,8000,200000,12580,2012800,10.06,62.9,4952,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,64000,16000,200000,12574,2011840,10.06,62.87,12399,array-index pointer chase; random permutation chain; two-array allocation method
+ESP32-C3,160,128000,32000,200000,12580,2012800,10.06,62.9,5238,array-index pointer chase; random permutation chain; two-array allocation method; next tested n=64000 failed allocation

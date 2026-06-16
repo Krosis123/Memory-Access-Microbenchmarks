@@ -1,0 +1,22 @@
+mode,array_bytes,n,median_tsc_ticks_per_access,interpretation
+random_pointer,1024,128,3.08,L1-speed region
+random_pointer,2048,256,3.03,L1-speed region
+random_pointer,4096,512,3.09,L1-speed region
+random_pointer,8192,1024,3.08,L1-speed region
+random_pointer,16384,2048,3.06,L1-speed region
+random_pointer,32768,4096,3.05,L1-speed region
+random_pointer,65536,8192,4.82,First cache boundary
+random_pointer,131072,16384,7.09,Larger private-cache / mid-level region
+random_pointer,262144,32768,8.25,Larger private-cache / mid-level region
+random_pointer,524288,65536,10.15,Larger private-cache / mid-level region
+random_pointer,1048576,131072,12.63,Larger private-cache / mid-level region
+random_pointer,2097152,262144,26.78,Shared-cache region
+random_pointer,4194304,524288,38.17,Shared-cache region
+random_pointer,8388608,1048576,53.37,Shared-cache region
+random_pointer,16777216,2097152,140.69,DRAM-dominated transition/region
+random_pointer,33554432,4194304,223.62,DRAM-dominated transition/region
+random_pointer,67108864,8388608,268.26,DRAM-dominated transition/region
+random_pointer,134217728,16777216,319.02,DRAM plateau with address-translation pressure
+random_pointer,268435456,33554432,317.62,DRAM plateau with address-translation pressure
+random_pointer,536870912,67108864,300.55,DRAM plateau with address-translation pressure
+random_pointer,1073741824,134217728,310.94,DRAM plateau with address-translation pressure
