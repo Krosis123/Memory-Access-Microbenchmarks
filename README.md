@@ -10,6 +10,6 @@
   
   doi       = {10.5281/zenodo.20723145},
   
-  url       = {https://doi.org/10.5281/zenodo.20723145}
+  url       = {(https://doi.org/10.5281/zenodo.20723145}
   
 }
